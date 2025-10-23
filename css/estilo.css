@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    padding:0;
+}
+#main{
+    background-color: bisque;
+}
+#h1{
+    font-size: 25px;
+    font-family:Arial;
+    color:purple;
+    text-align: center;
+}
+#topo{
+    background-color: purple;
+    height: 80px;
+}
+#topo ul li{
+    display: inline-block;
+    padding: 30px;
+    padding-left: 265px;
+}
+#topo ul li a{
+    display: block;
+    text-decoration: none;
+    font-size: 21px;
+    color: white 
+}
+#topo ul li a:hover{
+    background-color: aqua;
+    color: black;
+}
+#footer{
+    background-color: purple;
+    color: bisque;
+    text-align: center;
+    padding: 20px;
+}
+#foto{     
+    width: 900px;
+    height: 550px;
+    padding-left: 16% ;
+}
+#texto{
+    font-family: 'Times New Roman';
+    color: purple;
+}
